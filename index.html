@@ -1,14 +1,42 @@
 <html>
-    <head>  
-<title>ToDo List</title>
-<link rel="stylesheet" href="css/style.css">
-    </head>
 
-    <body>
-        <h1>ToDo List</h1>
-        
-        
-    </body>
+<head>
+    <title>ToDo List</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <h1 id="title">TODO LIST</h1>
+    </header>
+
+    <main id="wrapper">
+        <form id="todo-add">
+            <div id="input-wrapper">
+                <input type="text" placeholder="write a new Todo list" id="todo-input" autocomplete="off">
+                <input type="date"  id="todo-date">
+            </div>
+            <button id="todo-button">ADD</button>
+        </form>
+
+        <div id="tools-wrapper">
+            <div id="filter">
+                <h2>FILTER</h2>
+            </div>
+                <h2 id="filter-value"></h2>
+            <div id="delete-all">
+                <h2>DELETE ALL</h2>
+            </div>
+        </div>
+
+        <ul id="list-task">
+ 
+        </ul>
+    </main>
+
+    <footer></footer>
 
     <script src="js/script.js"></script>
+</body>
+
 </html>
